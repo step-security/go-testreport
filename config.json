@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "becheran/go-testreport",
+    "synced_tag": "v0.3.2",
+    "synced_commit": "90efc1ce13c872f23d6bc8a069527c26288b8f9c",
+    "archived": false
+  }
+}
